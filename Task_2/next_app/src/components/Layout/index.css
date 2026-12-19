@@ -1,0 +1,30 @@
+/* src/components/Layout/index.css */
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.header {
+  width: 100%;
+  text-align: center;
+}
+
+.content {
+  width: 100%;
+  display: flex;
+  min-height: 100vh;
+  justify-content: center;
+  padding: 24px;
+}
+
+.footer {
+  color: white;
+  background-color: #001529;
+  font-size: 20px;
+  font-weight: bold;
+  width: 100%;
+  text-align: center;
+}

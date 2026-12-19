@@ -1,0 +1,21 @@
+/* src/components/Album/index.css */
+.album-container {	
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.photo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.photo-img {
+  height: 250px;
+  width: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+}
